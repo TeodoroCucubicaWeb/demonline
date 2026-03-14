@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon-demon.ico" type="image/x-icon">
+    <title>Demonline</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="estilo/style.css">
+    <link rel="stylesheet" href="estilo/media.css">
+    <!-- Importando fontes do Google Fonts --> <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"> 
+</head>
+<body onresize="mudouTamanho ()">
+    <header>
+        
+            <h1 class="logo">👹Demonline</h1>
+        <div id="op" ><i onclick="clickMenu ()" id="amburguer" class="material-icons">menu</i></div>
+
+        <nav id="itens">
+            <a href="index.html">Home</a>
+            <a href="site-externo/destaque.html">Destaque</a>
+            <!-- <a href="comentario.html">Comentário</a> -->
+            <a href="https://teodorocucubicaweb.github.io/portfolio/" target="_blank" id="ut">Sobre o criador</a>
+            
+        </nav>
+    </header>
+    <main>
+        <section class="texto">
+            <h1>Demon Slayer</h1>
+            <p class="maisp">Demon Slayer acompanha Tanjiro Kamado em sua jornada para derrotar Muzan Kibutsuji e salvar sua irmã Nezuko, passando por batalhas épicas e treinamentos ao longo de cinco temporadas e filmes adaptados.
+                </p>
+                <p id="pi" >Assista Demon Slayer em um só lugar. Explore as 5 temprdas, econtre episodios rapidamente, marque seus favoritos e continue de onde parou.</p>
+            
+                <p class="maisp">
+            Disfruta dos melhores animes ao seu conforto, sem pagar nada. Só aqui na Demonline!
+        </p>
+
+            <a id="btn-t" href="index.html">Ver temporadas</a> 
+            <a id="btn-c" href="">Continuar assitindo</a>
+            
+        </section>
+        <div class="img">
+                <img src="img/demon-slayer/Demon-Slayer-principal.jpg" alt="Imagem Demon Slayer">
+            </div>
+        <section class="temporada">
+            <h2 id="TP" >Temporadas e episódios</h2>
+
+            <form action="">
+            <label id="tp" for="pesquisa">Temporada: </label>
+            <select name="pesquisa" id="seletorTemporada">
+                <!-- <option value="all">Todas</option> -->
+              <option value="temporada1">Temporada 1</option>
+              <option value="temporada2">Temporada 2</option>
+              <option value="temporada3">Temporada 3</option>
+              <option value="temporada4">Temporada 4</option>
+              <option value="temporada5">Temporada 5</option>
+            </select>
+
+            <!-- <input type="text" id="text" placeholder="Buscar por titulo ou número"> -->
+
+            <input id="btn" type="button" value="Buscar temporada">
+
+            <input type="reset" id="limpar" value="Limpar filtros"> 
+
+            </form>
+            <aside class="video temporada1">
+                <h2 class="ptp">Primeira Temporada de 15.ep</h2>
+
+                <video src="temporadas/T1/t1-01.mp4" controls></video>
+                <video src="temporadas/T1/t1-02.mp4" controls></video>
+                <video src="temporadas/T1/t1-03.mp4" controls></video>
+                <video src="temporadas/T1/t1-04.mp4" controls></video>
+                <video src="temporadas/T1/t1-05.mp4" controls></video>
+                <video src="temporadas/T1/t1-06.mp4" controls></video>
+                <video src="temporadas/T1/t1-07.mp4" controls></video>
+                <video src="temporadas/T1/t1-08.mp4" controls></video>
+                <video src="temporadas/T1/t1-09.mp4" controls></video>
+                <video src="temporadas/T1/t1-10.mp4" controls></video>
+                <video src="temporadas/T1/t1-11.mp4" controls></video>
+                <video src="temporadas/T1/t1-12.mp4" controls></video>
+                <video src="temporadas/T1/t1-13.mp4" controls></video>
+                <video src="temporadas/T1/t1-14.mp4" controls></video>
+                <video src="temporadas/T1/t1-15.mp4" controls></video>
+                
+            </aside>
+            <aside class="video temporada2">
+                <h2 class="ptp">Segunda temporada de 15.ep</h2>
+                <video src="temporadas/T1/t1-16.mp4" controls></video>
+                <video src="temporadas/T1/t1-17.mp4" controls></video>
+                <video src="temporadas/T1/t1-18.mp4" controls></video>
+                <video src="temporadas/T1/t1-19.mp4" controls></video>
+                <video src="temporadas/T1/t1-20.mp4" controls></video>
+                <video src="temporadas/T1/t1-21.mp4" controls></video>
+                <video src="temporadas/T1/t1-22.mp4" controls></video>
+                <video src="temporadas/T1/t1-23.mp4" controls></video>
+                <video src="temporadas/T1/t1-24.mp4" controls></video>
+                <video src="temporadas/T1/t1-25.mp4" controls></video>
+                <video src="temporadas/T2/t2-01.mp4" controls></video>
+                <video src="temporadas/T2/t2-02.mp4" controls></video>
+                <video src="temporadas/T2/t2-03.mp4" controls></video>
+                <video src="temporadas/T2/t2--04.mp4" controls></video>
+                <video src="temporadas/T2/t2-05.mp4" controls></video>
+                
+            </aside>
+            <aside class="video temporada3">
+                <h2 class="ptp">Terceira temporada de 13.ep</h2>
+                <video src="temporadas/T2/t2-06.mp4" controls></video>
+                <video src="temporadas/T2/t2-07.mp4" controls></video>
+                <video src="temporadas/T3/t3-01.mp4" controls></video>
+                <video src="temporadas/T3/t3-02.mp4" controls></video>
+                <video src="temporadas/T3/t3-03.mp4" controls></video>
+                <video src="temporadas/T3/t3-04.mp4" controls></video>
+                <video src="temporadas/T3/t3-05.mp4" controls></video>
+                <video src="temporadas/T3/t3-06.mp4" controls></video>
+                <video src="temporadas/T3/t3-07.mp4" controls></video>
+                <video src="temporadas/T3/t3-08.mp4" controls></video>
+                <video src="temporadas/T3/t3-09.mp4" controls></video>
+                <video src="temporadas/T3/t3-10.mp4" controls></video>
+                <video src="temporadas/T3/t3-11.mp4" controls></video>
+            </aside>
+            <aside class="video temporada4">
+                <h2 class="ptp">Quarta temporada de 11.ep</h2>
+                <video src="temporadas/T4/t4-01.mp4" controls></video>
+                <video src="temporadas/T4/t4-02.mp4" controls></video>
+                <video src="temporadas/T4/t4-03.mp4" controls></video>
+                <video src="temporadas/T4/t4-04.mp4" controls></video>
+                <video src="temporadas/T4/t4-05.mp4" controls></video>
+                <video src="temporadas/T4/t4-06.mp4" controls></video>
+                <video src="temporadas/T4/t4-07.mp4" controls></video>
+                <video src="temporadas/T4/t4-08.mp4" controls></video>
+                <video src="temporadas/T4/t4-09.mp4" controls></video>
+                <video src="temporadas/T4/t4-10.mp4" controls></video>
+                <video src="temporadas/T4/t4-11.mp4" controls></video>
+                <!-- <video src=""></video> -->
+            </aside>
+            <aside class="video temporada5">
+                <h2 class="ptp">Quinta Temporada de 8.ep</h2>
+                <video src="temporadas/T5/t5-01.mp4" controls></video>
+                <video src="temporadas/T5/t5-02.mp4" controls></video>
+                <video src="temporadas/T5/t5-03.mp4" controls></video>
+                <video src="temporadas/T5/t5-04.mp4" controls></video>
+                <video src="temporadas/T5/t5-05.mp4" controls></video>
+                <video src="temporadas/T5/t5-06.mp4" controls></video>
+                <video src="temporadas/T5/t5-07.mp4" controls></video>
+                <video src="temporadas/T5/t5-08.mp4" controls></video>
+            </aside>
+            <p id="pfim">Espero que tenhas gostado deste grande projeto feito para reunir fãs de demonline num só lugar...</p>
+            <!-- <p id="comentar" ><a href="#">Deixar um comentario!</a></p> -->
+        </section>
+
+        <footer>
+            <p>Demonline projecto criado por <a href="https://teodorocucubicaweb.github.io/portfolio/">Teodoro Web</a> <img style="width: 20px" src="img/icones/nerd.png" alt=""></p> 
+            <p> Desenvolvidor Full Stack</p>
+        </footer>
+    </main>
+    <script src="codico.js"></script>
+</body>
+</html>

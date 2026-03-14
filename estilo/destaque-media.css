@@ -1,0 +1,125 @@
+@media screen and (min-width:320px) and (max-width: 425px) {
+
+header>h1{
+    font-size: 1.3em;
+}
+
+#descricao{
+    font-size: 1.3em;
+}
+
+section h2{
+    font-size: 1.4em;
+    text-align: center;
+}
+
+
+section p{
+    line-height: 25px;
+    text-indent: 10px;
+    text-align: left;
+    margin-left: 1%;
+    padding: 10px;
+}
+
+main{
+    display: grid;
+    grid-template-rows: (5, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#img1{
+    width: 100%;
+}
+
+#img3{
+    width: 100%;
+}
+
+#img4{
+    width: 100%;
+}
+
+article#primeiro{
+    width: 100%;
+    grid-row-start: 1;
+    grid-column-start: 1;
+    grid-column-end: -1;
+}
+
+article#primeiro> aside> img{
+    grid-row-start: 1;
+    grid-column-start: 2;
+    height: 350px;
+}
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+header{
+    display: grid;
+    grid-template-rows: 1;
+    grid-template-columns: 70% 10% 1fr;
+    justify-content: start;
+    justify-items: start;
+    align-content: space-around;
+    align-items: end;
+}
+
+
+    #img1{
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#img4{
+    width:100%
+}
+
+#img3{
+    width: 100%;
+}
+
+#img4{
+    width: 100%;
+}
+}
+
+@media screen and (min-width:1030px) {
+   header{
+    display: grid;
+    grid-template-rows: 1;
+    grid-template-columns: 80% 8% 1fr;
+    justify-content: start;
+    justify-items: start;
+    align-content: space-around;
+    align-items: end;
+}
+   
+    header h1{
+        font-size: 1.8em;
+    }
+
+    #descricao{
+        font-size: 2em;
+    }
+
+    .destacado{
+        font-size: 2em;
+    }
+    #destacado2{
+        margin-top: -170px;
+    }
+    img{
+        display: none;
+    }
+    section p{
+        font-size: 1.4em;
+        line-height: 40px;
+    }
+    section{
+        width: 70%;
+    }
+}
